@@ -18,7 +18,7 @@ We evaluate PGR-Net on three public medical image segmentation datasets. Please 
 
 - **Synapse** — from the MICCAI 2015 Multi-Atlas Abdomen Labeling Challenge ("Beyond the Cranial Vault"). A free Synapse account and acceptance of the data-use terms are required before download. The 18/12 case split (2212 training slices) used in most papers follows the TransUNet protocol.
 - **ACDC** — from the MICCAI 2017 Automated Cardiac Diagnosis Challenge. The challenge is closed, but the data and ground truth remain public; 100 annotated exams are available (direct database entry: [CREATIS Human Heart Project](https://humanheart-project.creatis.insa-lyon.fr/database/#collection/637218c173e9f0047faa00fb)).
-- **FIVES** — 800 high-resolution fundus images (200 each: AMD / DR / Glaucoma / Normal), 600 train / 200 test, with pixel-wise vessel annotations, a quality-assessment table, and CC BY 4.0 license.
+- **FIVES** — 800 high-resolution fundus images (200 each: AMD / DR / Glaucoma / Normal), with pixel-wise vessel annotations, a quality-assessment table, and CC BY 4.0 license.
 
 ### Citation
 
