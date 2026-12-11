@@ -1,5 +1,5 @@
 # PGR-Net
-The offical implementation of " PGR-NET:PROGRESSIVEGLOBALRECTIFICATIONNETWORKFORMEDICALIMAGE SEGMENTATION".
+The offical implementation of "PGR-Net: Progressive Global Rectification Network for Medical Image Segmentation".
 
 This is a heat map based on the Synapse dataset in the ablation study.
 <img src="PGR-Net/2D/ablation_heat_map.jpg" width="80%" alt="数据图表">
@@ -27,3 +27,21 @@ If you use these datasets, please also cite their original papers:
 - Synapse: Landman et al., *MICCAI 2015 Multi-Atlas Labeling Beyond the Cranial Vault — Workshop and Challenge*.
 - ACDC: Bernard et al., "Deep Learning Techniques for Automatic MRI Cardiac Multi-structures Segmentation and Diagnosis: Is the Problem Solved?", *IEEE TMI*, 37(11): 2514-2525, 2018. (required by the dataset provider)
 - FIVES: Jin et al., "FIVES: A Fundus Image Dataset for Artificial Intelligence based Vessel Segmentation", *Scientific Data*, 9: 475, 2022.
+
+## Citation
+
+If you find this work useful, please consider citing our paper:
+
+```bibtex
+@article{ZHU2027105046,
+  title     = {PGR-Net: Progressive Global Rectification Network for medical image segmentation},
+  journal   = {Computer Vision and Image Understanding},
+  volume    = {275},
+  pages     = {105046},
+  year      = {2027},
+  issn      = {1077-3142},
+  doi       = {10.1016/j.cviu.2026.105046},
+  url       = {https://www.sciencedirect.com/science/article/pii/S1077314226004133},
+  author    = {Xiangbo Zhu and Li Li and Jianyi Liu},
+  keywords  = {Medical image, Image segmentation, Hybrid architecture, Progressive Global Rectification}
+}
